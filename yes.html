@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Said YES! 💕</title>
+    <link rel="stylesheet" href="yes-style.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bgMusic" autoplay loop>
+        <source src="assets/love-song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <canvas id="confetti"></canvas>
+
+    <div class="container">
+        <div class="success-content">
+            <div class="heart-burst">💕</div>
+            <h1 class="success-title">YOU SAID YES! 🎉</h1>
+            
+            <div class="couple-section">
+                <img id="coupleImage" src="assets/couple.jpeg" alt="Us together" class="couple-image">
+            </div>
+
+            <div class="love-letter">
+                <div class="letter-header">Dear thepuli,</div>
+                <div class="letter-content">
+                    <p>
+                        From the moment I saw you, I knew my life would never be the same. Every day with you 
+                        is a blessing that I don't take for granted. Your smile brightens my darkest days, and 
+                        your laughter is my favorite sound in the world.
+                    </p>
+                    <p>
+                        You make me want to be a better person. With you, I feel like I can conquer anything. 
+                        I love the way you make me feel safe, loved, and cherished. Every moment with you feels 
+                        like a beautiful dream that I never want to wake up from.
+                    </p>
+                    <p>
+                        Will you be my Valentine? Not just today, but forever? Let's build a lifetime of 
+                        beautiful memories together. I promise to love you with all my heart, to support your 
+                        dreams, and to always be there for you.
+                    </p>
+                    <p>
+                        You are my greatest adventure, my sweetest dream, and my forever love.
+                    </p>
+                    <p class="signature">Forever Yours,<br>Your Love ❤️</p>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-back" onclick="goBack()">❤️ Back Home</button>
+                <button class="btn btn-share" onclick="shareJoy()">📱 Share the Joy</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="confetti.js"></script>
+    <script src="yes-script.js"></script>
+</body>
+</html>
